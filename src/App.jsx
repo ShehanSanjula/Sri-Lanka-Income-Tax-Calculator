@@ -609,7 +609,7 @@ function App() {
               </a>
             </div>
             <p className="text-sm font-mono text-emerald-400/80">
-              &copy; 2018-{new Date().getFullYear()} Copyright <span className="text-emerald-100 font-bold">Shehan Sanjula</span> All rights reserved.
+              &copy; 2018-{Math.max(2027, new Date().getFullYear())} Copyright <span className="text-emerald-100 font-bold">Shehan Sanjula</span> All rights reserved.
             </p>
           </div>
         </footer>

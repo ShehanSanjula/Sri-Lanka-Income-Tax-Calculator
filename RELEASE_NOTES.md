@@ -1,5 +1,11 @@
 # Release Notes
 
+## v1.9.1 - Improvements
+
+### ⚙️ Improvements
+
+- **General Maintenance & UI Polish**: Applied minor interface refinements and routine maintenance updates for improved consistency and reliability.
+
 ## 🚀 v1.9 — Budget 2027 PAYE Revision & Live Regime Comparison
 
 ### ✨ New Features
